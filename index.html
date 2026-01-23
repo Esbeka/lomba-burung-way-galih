@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merpati Balap</title>
+    <link rel="stylesheet" href="assets/css/output.css">
+  </head>
+  <body>
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <nav class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+          
+          <!-- Logo + Nama -->
+          <div class="flex items-center gap-3">
+            <img src="assets/img/logo.png" alt="Logo" class="h-10 w-auto">
+            <span class="font-bold text-lg text-green-700">
+              Merpati Balap Way Galih
+            </span>
+          </div>
+          
+          <!-- Menu Desktop -->
+          <div class="hidden md:flex space-x-6 font-medium">
+            <a href="index.html" class="text-gray-700 hover:text-green-600">Beranda</a>
+            <a href="pages/tentang.html" class="text-gray-700 hover:text-green-600">Tentang</a>
+            <a href="pages/informasi-lomba.html" class="text-gray-700 hover:text-green-600">Informasi Lomba</a>
+            <a href="pages/jadwal-lokasi.html" class="text-gray-700 hover:text-green-600">Jadwal & Lokasi</a>
+            <a href="pages/galeri.html" class="text-gray-700 hover:text-green-600">Galeri</a>
+            <a href="pages/kontak.html" class="text-gray-700 hover:text-green-600">Kontak</a>
+          </div>
+          
+          <!-- Button Mobile -->
+          <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+            ☰
+          </button>
+        </div>
+        
+        <!-- Menu Mobile -->
+    <div id="menu" class="hidden md:hidden flex flex-col space-y-2 pb-4">
+      <a href="index.html" class="block text-gray-700 hover:text-green-600">Beranda</a>
+      <a href="pages/tentang.html" class="block text-gray-700 hover:text-green-600">Tentang</a>
+      <a href="pages/informasi-lomba.html" class="block text-gray-700 hover:text-green-600">Informasi Lomba</a>
+      <a href="pages/jadwal-lokasi.html" class="block text-gray-700 hover:text-green-600">Jadwal & Lokasi</a>
+      <a href="pages/galeri.html" class="block text-gray-700 hover:text-green-600">Galeri</a>
+      <a href="pages/kontak.html" class="block text-gray-700 hover:text-green-600">Kontak</a>
+    </div>
+  </nav>
+</header>
+
+<section class="relative h-screen">
+  <!-- Background Image -->
+  <img 
+  src="assets/img/banner/lomba.jpg"
+  alt="Lomba Merpati Balap"
+  class="absolute inset-0 w-full h-full object-cover"
+  >
+  
+  <!-- Overlay Gradient -->
+  <div class="absolute inset-0 bg-gradient-to-r from-green-900/80 via-green-800/60 to-transparent"></div>
+  
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto h-full flex items-center px-4">
+    <div class="text-white max-w-xl">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">
+        Merpati Balap Way Galih
+      </h1>
+      <p class="text-lg mb-6">
+        Media informasi dan promosi lomba merpati balap
+        sebagai bagian dari tradisi dan budaya Desa Way Galih.
+      </p>
+      <div class="flex gap-4">
+        <a href="pages/jadwal-lokasi.html"
+        class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-md font-semibold">
+        Lihat Jadwal
+      </a>
+      <a href="pages/informasi-lomba.html"
+      class="border border-white px-6 py-3 rounded-md font-semibold hover:bg-white hover:text-green-700">
+      Informasi Lomba
+    </a>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="py-16 bg-gray-50">
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    
+    <h2 class="text-3xl font-bold text-green-700 mb-6">
+      Sekilas Tentang Lomba
+    </h2>
+    
+    <p class="text-gray-700 text-lg leading-relaxed">
+      Lomba merpati balap merupakan salah satu kegiatan tradisional yang rutin
+      dilaksanakan oleh masyarakat Desa Way Galih. Kegiatan ini tidak hanya
+      menjadi ajang perlombaan, tetapi juga menjadi sarana silaturahmi dan
+      hiburan bagi warga.
+    </p>
+    
+    <p class="text-gray-700 text-lg leading-relaxed mt-4">
+      Selain itu, lomba merpati balap juga memberikan dampak positif bagi
+      perekonomian desa melalui keterlibatan pelaku UMKM dan partisipasi
+      masyarakat. Melalui website ini, informasi lomba diharapkan dapat
+      tersampaikan secara lebih luas dan mudah diakses.
+    </p>
+    
+  </div>
+</section>
+
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Judul -->
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-green-700">
+        Informasi Utama
+      </h2>
+      <p class="text-gray-600 mt-2">
+        Beberapa informasi penting terkait lomba merpati balap di Desa Way Galih
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div
+        class="group bg-gray-50 p-6 rounded-lg shadow
+               transition-all duration-300
+               hover:shadow-xl hover:-translate-y-2 hover:bg-green-50">
+        <div class="text-4xl mb-4 transition group-hover:scale-110">📅</div>
+        <h3 class="text-xl font-semibold mb-2 transition group-hover:text-green-700">
+          Jadwal Lomba
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Informasi jadwal pelaksanaan lomba merpati balap yang rutin
+          diselenggarakan di Desa Way Galih.
+        </p>
+        <a href="pages/jadwal-lokasi.html"
+           class="text-green-600 font-semibold hover:underline">
+          Lihat Jadwal →
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="group bg-gray-50 p-6 rounded-lg shadow
+               transition-all duration-300
+               hover:shadow-xl hover:-translate-y-2 hover:bg-green-50">
+        <div class="text-4xl mb-4 transition group-hover:scale-110">📍</div>
+        <h3 class="text-xl font-semibold mb-2 transition group-hover:text-green-700">
+          Lokasi Perlombaan
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Lokasi lapangan lomba merpati balap beserta petunjuk arah
+          untuk memudahkan peserta dan pengunjung.
+        </p>
+        <a href="pages/jadwal-lokasi.html"
+           class="text-green-600 font-semibold hover:underline">
+          Lihat Lokasi →
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="group bg-gray-50 p-6 rounded-lg shadow
+               transition-all duration-300
+               hover:shadow-xl hover:-translate-y-2 hover:bg-green-50">
+        <div class="text-4xl mb-4 transition group-hover:scale-110">🏆</div>
+        <h3 class="text-xl font-semibold mb-2 transition group-hover:text-green-700">
+          Aturan & Informasi
+        </h3>
+        <p class="text-gray-600 mb-4">
+          Ketentuan umum, kategori lomba, serta informasi penting
+          bagi peserta lomba merpati balap.
+        </p>
+        <a href="pages/informasi-lomba.html"
+           class="text-green-600 font-semibold hover:underline">
+          Selengkapnya →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Judul -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-green-700">
+        Galeri Kegiatan
+      </h2>
+      <p class="text-gray-600 mt-2">
+        Dokumentasi suasana lomba merpati balap di Desa Way Galih
+      </p>
+    </div>
+
+    <!-- Slider -->
+    <div class="overflow-hidden relative">
+      <div
+        id="gallery-slider"
+        class="flex transition-transform duration-700 ease-in-out"
+      >
+        <img src="assets/img/galeri/1.jpg" class="w-full md:w-1/2 lg:w-1/3 h-64 object-cover">
+        <img src="assets/img/galeri/2.jpg" class="w-full md:w-1/2 lg:w-1/3 h-64 object-cover">
+        <img src="assets/img/galeri/3.jpg" class="w-full md:w-1/2 lg:w-1/3 h-64 object-cover">
+        <img src="assets/img/galeri/4.jpg" class="w-full md:w-1/2 lg:w-1/3 h-64 object-cover">
+        <img src="assets/img/galeri/5.jpg" class="w-full md:w-1/2 lg:w-1/3 h-64 object-cover">
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-8">
+      <a href="pages/galeri.html"
+         class="inline-block bg-green-600 hover:bg-green-700
+                text-white px-8 py-3 rounded-md font-semibold">
+        Lihat Galeri Lengkap
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="py-16 bg-green-700">
+  <div class="max-w-7xl mx-auto px-4 text-center text-white">
+
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">
+      Tertarik Mengikuti Lomba Merpati Balap?
+    </h2>
+
+    <p class="text-lg mb-8 max-w-2xl mx-auto">
+      Dapatkan informasi lengkap seputar jadwal, lokasi, serta ketentuan
+      lomba merpati balap di Desa Way Galih.
+    </p>
+
+    <div class="flex flex-col md:flex-row justify-center gap-4">
+      <a href="pages/kontak.html"
+         class="bg-white text-green-700 px-8 py-3 rounded-md
+                font-semibold hover:bg-gray-100 transition">
+        Hubungi Panitia
+      </a>
+
+      <a href="pages/informasi-lomba.html"
+         class="border border-white px-8 py-3 rounded-md
+                font-semibold hover:bg-white hover:text-green-700 transition">
+        Informasi Lomba
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="bg-green-900 text-gray-200">
+  <div class="max-w-7xl mx-auto px-4 py-12">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Tentang -->
+      <div>
+        <h3 class="text-xl font-bold text-white mb-4">
+          Merpati Balap Way Galih
+        </h3>
+        <p class="text-sm leading-relaxed">
+          Website informasi dan promosi lomba merpati balap
+          sebagai bagian dari tradisi dan budaya masyarakat
+          Desa Way Galih.
+        </p>
+      </div>
+
+      <!-- Menu -->
+      <div>
+        <h3 class="text-xl font-bold text-white mb-4">
+          Menu
+        </h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-white">Beranda</a></li>
+          <li><a href="pages/tentang.html" class="hover:text-white">Tentang</a></li>
+          <li><a href="pages/informasi-lomba.html" class="hover:text-white">Informasi Lomba</a></li>
+          <li><a href="pages/jadwal-lokasi.html" class="hover:text-white">Jadwal & Lokasi</a></li>
+          <li><a href="pages/galeri.html" class="hover:text-white">Galeri</a></li>
+          <li><a href="pages/kontak.html" class="hover:text-white">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div>
+        <h3 class="text-xl font-bold text-white mb-4">
+          Kontak
+        </h3>
+        <ul class="space-y-2 text-sm">
+          <li>📍 Desa Way Galih</li>
+          <li>📞 08xxxxxxxxxx</li>
+          <li>📧 waygalih@example.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-green-800 mt-8 pt-4 text-center text-sm">
+      © 2026 KKN Universitas Lampung — Desa Way Galih 2
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
