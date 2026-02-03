@@ -8,11 +8,11 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-red-300: oklch(80.8% 0.114 19.571);
-    --color-green-50: oklch(98.2% 0.018 155.826);
-    --color-green-600: oklch(62.7% 0.194 149.214);
-    --color-green-700: oklch(52.7% 0.154 150.069);
-    --color-green-800: oklch(44.8% 0.119 151.328);
-    --color-green-900: oklch(39.3% 0.095 152.535);
+    --color-green-50: oklch(97.5% 0.02 145); /* Softer green */
+    --color-green-600: oklch(65% 0.18 145);  /* Balanced green */
+    --color-green-700: oklch(55% 0.15 145);  /* Slightly lighter */
+    --color-green-800: oklch(45% 0.12 145);  /* Softer dark green */
+    --color-green-900: oklch(38% 0.1 145);   /* Less harsh */
     --color-gray-50: oklch(98.5% 0.002 247.839);
     --color-gray-100: oklch(96.7% 0.003 264.542);
     --color-gray-200: oklch(92.8% 0.006 264.531);
@@ -393,10 +393,10 @@
     background-color: var(--color-gray-50);
   }
   .bg-green-600 {
-    background-color: var(--color-green-600);
+    background-color: oklch(65% 0.18 145); /* Balanced green */
   }
   .bg-green-700 {
-    background-color: var(--color-green-700);
+    background-color: oklch(55% 0.15 145); /* Slightly lighter */
   }
   .bg-green-900 {
     background-color: var(--color-green-900);
@@ -515,10 +515,10 @@
     color: var(--color-gray-700);
   }
   .text-green-600 {
-    color: var(--color-green-600);
+    color: oklch(65% 0.18 145); /* Balanced green */
   }
   .text-green-700 {
-    color: var(--color-green-700);
+    color: oklch(55% 0.15 145); /* Slightly lighter */
   }
   .text-red-300 {
     color: var(--color-red-300);
